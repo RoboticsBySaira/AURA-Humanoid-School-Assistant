@@ -1,0 +1,24 @@
+
+- ros_topic_name: /aura/right_shoulder_cmd
+  gz_topic_name: /model/aura_school_assistant/joint/right_shoulder_joint/0/cmd_pos
+  ros_type_name: std_msgs/msg/Float64
+  gz_type_name: gz.msgs.Double
+  direction: ROS_TO_GZ
+
+- ros_topic_name: /aura/right_elbow_cmd
+  gz_topic_name: /model/aura_school_assistant/joint/right_elbow_joint/0/cmd_pos
+  ros_type_name: std_msgs/msg/Float64
+  gz_type_name: gz.msgs.Double
+  direction: ROS_TO_GZ
+
+- ros_topic_name: /aura/right_wrist_cmd
+  gz_topic_name: /model/aura_school_assistant/joint/right_wrist_joint/0/cmd_pos
+  ros_type_name: std_msgs/msg/Float64
+  gz_type_name: gz.msgs.Double
+  direction: ROS_TO_GZ
+
+- ros_topic_name: /aura/neck_cmd
+  gz_topic_name: /model/aura_school_assistant/joint/neck_joint/0/cmd_pos
+  ros_type_name: std_msgs/msg/Float64
+  gz_type_name: gz.msgs.Double
+  direction: ROS_TO_GZ
